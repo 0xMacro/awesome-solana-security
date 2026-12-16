@@ -89,6 +89,7 @@ We highly recommend using [Anchor](https://www.anchor-lang.com), a framework for
 - [Squads program](https://github.com/Squads-Protocol/v4): Multisig protocol
 - [Solana Upgradeable BPF Loader program](https://github.com/solana-program/loader-v3)
 - [Solana Address Lookup Table program](https://github.com/solana-program/address-lookup-table)
+- [Ratum](https://github.com/JoeStrangeQ/ratum): Minimal formally verified SPL Token vault written in Lean 4 and compiled to certified sBPF v3 (9,880 B, 7/7 proofs verified across 3 independent kernels)
 
 ### Places to Ask Questions
 - [Solana Stack Exchange](https://solana.stackexchange.com/) 
