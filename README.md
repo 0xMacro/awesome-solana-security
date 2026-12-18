@@ -101,6 +101,7 @@ We highly recommend using [Anchor](https://www.anchor-lang.com), a framework for
 - [John Saigle's Anchor version detector](https://github.com/johnsaigle/anchor-version-detector): Helps figure out which versions of Rust, Solana, and Anchor are compatible with a given Anchor project.
 - [Ackee's Trident](https://ackee.xyz/trident/docs/latest/): Fuzzing framework for Solana
 - [Ackee's Solana IDE extension](https://marketplace.visualstudio.com/items?itemName=AckeeBlockchain.solana): Automatically detects common security issues in Solana programs and visualizes Trident fuzzing coverage
+- [contract-preflight](https://github.com/Agony13/contract-preflight): Zero-dependency Node.js CLI and GitHub Action for ~100ms static preflight on Solana (Anchor), Soroban, and Solidity codebases—flags UncheckedAccount missing `/// CHECK:` across multi-line `#[account]` blocks, unchecked CPI `invoke`/`invoke_signed`, and dropped auth results
 
 ### CTFs
 - [Ackee Solana CTF](https://github.com/Ackee-Blockchain/Solana-Auditors-Bootcamp/tree/master/Capture-the-Flag)
