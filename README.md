@@ -102,6 +102,8 @@ We highly recommend using [Anchor](https://www.anchor-lang.com), a framework for
 - [Ackee's Trident](https://ackee.xyz/trident/docs/latest/): Fuzzing framework for Solana
 - [Ackee's Solana IDE extension](https://marketplace.visualstudio.com/items?itemName=AckeeBlockchain.solana): Automatically detects common security issues in Solana programs and visualizes Trident fuzzing coverage
 
+- [Meridian](https://github.com/meridian-network-33/meridian): Receipt for a deployed Solana program binding program ID, ELF hash, and upgrade authority; goes stale on upgrade
+
 ### CTFs
 - [Ackee Solana CTF](https://github.com/Ackee-Blockchain/Solana-Auditors-Bootcamp/tree/master/Capture-the-Flag)
 
