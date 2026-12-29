@@ -94,6 +94,7 @@ We highly recommend using [Anchor](https://www.anchor-lang.com), a framework for
 - [Solana Stack Exchange](https://solana.stackexchange.com/) 
 
 ### Tools
+- [SolScope](https://github.com/newgodev/solscope): Zero-dependency Solana Token-2022 TLV decoder, local pre-sign transaction drainer firewall (Legacy/v0 + DEX fair-value checks), 2-hop wallet-cluster forensics, and 10-tool MCP server
 - [Solana playground](https://beta.solpg.io/) 
 - [Rust playground](https://play.rust-lang.org/)
 - [Sec3's IDL Guesser](https://github.com/sec3-service/IDLGuesser): Reverse engineers IDL from onchain programs for easier integration
