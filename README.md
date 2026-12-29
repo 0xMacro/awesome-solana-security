@@ -72,6 +72,7 @@ We highly recommend using [Anchor](https://www.anchor-lang.com), a framework for
   - Offside's Token-2022 best practices [Part 1](https://blog.offside.io/p/token-2022-security-best-practices-part-1) and [Part 2](https://blog.offside.io/p/token-2022-security-best-practices-part-2)
   - [Neodyme's Token-2022 security](https://neodyme.io/en/blog/token-2022)
 
+- [Hackerbane's Solana program audit checklist](https://hackerbane.com/research/solana-program-audit-checklist): Code-level security checklist for Anchor and native Rust Solana programs covering signer and owner checks, duplicate mutable accounts, canonical PDA bumps, CPIs, Token-2022 extensions, and checked arithmetic
 
 ### Codebases to Study
 **Essential:**
